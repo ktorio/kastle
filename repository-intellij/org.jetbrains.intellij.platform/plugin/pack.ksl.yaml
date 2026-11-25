@@ -37,11 +37,11 @@ properties:
   - key: platformVersion
     type: string
     hidden: true
-    default: "2026.2.4"
+    default: "2026.2.5.1"
   - key: platformVersionModular
     type: string
     hidden: true
-    default: "2026.2.4"
+    default: "2026.2.5.1"
   - key: intellijPlatformGradlePluginVersion
     type: string
     hidden: true
